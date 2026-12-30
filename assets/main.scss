@@ -25,9 +25,6 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius
 @media (max-width:600px){
   .site-header .site-nav{position:static;background:transparent;border:0;border-radius:0;text-align:left;gap:24px}
   .site-header-inner{gap:8px}
-  /* Date always sits under the title, whatever the title's length. */
-  .post-rows li a{flex-direction:column;flex-wrap:nowrap;gap:2px}
-  .post-rows li a .meta{align-self:flex-start}
 }
 
 .hero{max-width:680px;margin:0 auto;padding:16px 24px}
@@ -43,10 +40,10 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius
 .card p{margin:0 0 14px;color:var(--muted);font-size:16px;line-height:1.55}
 
 .post-rows{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
-.post-rows li a{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding:16px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--text)}
+.post-rows li a{display:flex;align-items:baseline;gap:24px;justify-content:space-between;padding:16px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--text)}
 .post-rows .row-title{font-size:18px;font-weight:600}
 .post-rows li a:hover .row-title{color:var(--accent)}
-.post-rows .meta{font-size:13px;opacity:.85;align-self:center}
+.post-rows .meta{font-size:13px;opacity:.75}
 
 .post-page{max-width:680px;margin:0 auto;padding:32px 24px}
 article.post{max-width:680px;margin:0 auto;padding:0 24px}

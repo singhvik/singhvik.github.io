@@ -10,7 +10,7 @@ layout: default
   <h2>Latest posts</h2>
   <ul class="post-rows">
     {% for post in site.posts limit:10 %}
-    <li><a href="{{ post.url | relative_url }}"><span class="row-title">{{ post.title | escape }}</span><span class="meta">{{ post.tags.first | default: post.categories.last }}, {{ post.date | date: "%-d %b %Y" }}</span></a></li>
+    <li><a href="{{ post.url | relative_url }}"><span class="row-title">{{ post.title | escape }}</span><span class="meta">{{ post.date | date: "%Y" }}</span></a></li>
     {% endfor %}
   </ul>
 </section>

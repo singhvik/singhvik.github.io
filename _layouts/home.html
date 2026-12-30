@@ -2,15 +2,18 @@
 layout: default
 ---
 <section class="hero">
-  <h1>{{ site.hero_title }}</h1>
-  <p>{{ site.hero_subtitle }}</p>
+  <div class="hero-box">
+    <h1>{{ site.hero_title }}</h1>
+    <p>{{ site.hero_subtitle }}</p>
+  </div>
 </section>
 
 <section class="latest" id="latest">
   <h2>Latest posts</h2>
   <ul class="post-rows">
     {% for post in site.posts limit:10 %}
-    <li><a href="{{ post.url | relative_url }}"><span class="row-title">{{ post.title | escape }}</span><span class="meta">{{ post.tags.first | default: post.categories.last }}</span></a></li>
+    {% assign tag = post.tags.first | default: post.categories.last %}
+    <li><a href="{{ post.url | relative_url }}"><span class="row-title">{{ post.title | escape }}</span><span class="meta pill-{{ tag | slugify }}">{{ tag }}</span></a></li>
     {% endfor %}
   </ul>
 </section>

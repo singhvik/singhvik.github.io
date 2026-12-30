@@ -5,7 +5,7 @@
 :root{--bg:#FAF7F2;--text:#2B2A28;--muted:#5C5852;--card:#fff;--line:#E4DCCF;--soft:#E4DCCF;--accent:#1F6F6B;--accent-d:#14504D;--tint:#E9F2F0}
 @media (prefers-color-scheme:dark){:root{--bg:#1B1A18;--text:#EEE9E0;--muted:#B5AFA4;--card:#252320;--line:#3A3732;--soft:#2E2B27;--accent:#5FB3AC;--accent-d:#8AD0CA;--tint:#22302E}}
 
-body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:18px;line-height:1.7}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:18px;line-height:1.7;border-top:4px solid var(--accent)}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;color:var(--text);line-height:1.2}
 a{color:var(--accent)}a:hover{color:var(--accent-d)}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
@@ -27,9 +27,10 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius
   .site-header-inner{gap:8px}
 }
 
-.hero{max-width:680px;margin:0 auto;padding:16px 24px}
+.hero{max-width:680px;margin:0 auto;padding:0 24px 16px}
 .hero h1{font-size:clamp(28px,4vw,36px);margin:0 0 12px}
 .hero p{font-size:18px;color:var(--muted);margin:0}
+.hero-box{background:var(--tint);border-radius:16px;padding:32px 28px}
 
 .latest{max-width:680px;margin:0 auto;padding:24px}
 .latest h2{font-size:22px;margin:0 0 12px}
@@ -43,7 +44,20 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius
 .post-rows li a{display:flex;align-items:baseline;gap:24px;justify-content:space-between;padding:16px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--text)}
 .post-rows .row-title{font-size:18px;font-weight:600}
 .post-rows li a:hover .row-title{color:var(--accent)}
-.post-rows .meta{font-size:13px;opacity:.75}
+.post-rows .meta{flex:none;font-size:12px;font-weight:600;line-height:1.8;padding:0 10px;border-radius:99px;background:var(--tint);color:var(--accent)}
+/* One soft colour per tag; a tag not listed here keeps the teal above. */
+.post-rows .pill-ai{background:#EDE7F6;color:#5B3F8C}
+.post-rows .pill-html{background:#FBE6DE;color:#94401F}
+.post-rows .pill-java{background:#F7ECCB;color:#715207}
+.post-rows .pill-docker{background:#E0EDF8;color:#1F5282}
+.post-rows .pill-bash{background:#E2F0E3;color:#2A6134}
+@media (prefers-color-scheme:dark){
+  .post-rows .pill-ai{background:#2F2942;color:#C7B4EE}
+  .post-rows .pill-html{background:#3B2821;color:#EDB19B}
+  .post-rows .pill-java{background:#37311D;color:#E8CB8B}
+  .post-rows .pill-docker{background:#1E2F3E;color:#98C6EC}
+  .post-rows .pill-bash{background:#22331F;color:#A6D4AB}
+}
 
 .post-page{max-width:680px;margin:0 auto;padding:32px 24px}
 article.post{max-width:680px;margin:0 auto;padding:0 24px}

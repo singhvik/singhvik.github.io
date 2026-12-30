@@ -21,6 +21,12 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius
 .site-nav .btn{background:var(--accent);color:#fff;padding:12px 20px;border-radius:8px;font-weight:600}
 .site-nav .btn:hover{background:var(--accent-d)}
 @media (prefers-color-scheme:dark){.site-nav .btn{color:#10201F}}
+/* Minima turns .site-nav into a floating white box on narrow screens, for a menu icon this header doesn't use. */
+@media (max-width:600px){
+  .site-header .site-nav{position:static;background:transparent;border:0;border-radius:0;text-align:left;line-height:1.7;gap:24px}
+  .site-header-inner{gap:8px}
+  .site-header .site-nav .btn{padding:8px 16px}
+}
 
 .hero{max-width:1040px;margin:0 auto;padding:48px 24px;display:flex;flex-wrap:wrap;gap:40px;align-items:center}
 .hero-text{flex:1 1 440px}

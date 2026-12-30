@@ -16,16 +16,17 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius
 .site-header{border:0;padding:12px 0}
 .site-header-inner,.site-footer-inner{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
 .brand{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:22px;color:var(--text);text-decoration:none}
-.site-nav{display:flex;gap:28px;align-items:center}
+/* Minima's clearfix would count as a third flex item and push the menu and footer links to the middle. */
+.site-header-inner::after,.site-footer-inner::after{content:none}
+.site-nav{display:flex;gap:28px;align-items:center;line-height:1.7}
 .site-nav a{color:var(--text);text-decoration:none}
-.site-nav .btn{background:var(--accent);color:#fff;padding:12px 20px;border-radius:8px;font-weight:600}
+.site-nav .btn{background:var(--accent);color:#fff;padding:8px 16px;border-radius:8px;font-weight:600}
 .site-nav .btn:hover{background:var(--accent-d)}
 @media (prefers-color-scheme:dark){.site-nav .btn{color:#10201F}}
 /* Minima turns .site-nav into a floating white box on narrow screens, for a menu icon this header doesn't use. */
 @media (max-width:600px){
-  .site-header .site-nav{position:static;background:transparent;border:0;border-radius:0;text-align:left;line-height:1.7;gap:24px}
+  .site-header .site-nav{position:static;background:transparent;border:0;border-radius:0;text-align:left;gap:24px}
   .site-header-inner{gap:8px}
-  .site-header .site-nav .btn{padding:8px 16px}
 }
 
 .hero{max-width:1040px;margin:0 auto;padding:48px 24px;display:flex;flex-wrap:wrap;gap:40px;align-items:center}

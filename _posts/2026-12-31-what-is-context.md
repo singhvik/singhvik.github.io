@@ -58,11 +58,11 @@ Replies can get slower and cost more, and details can get lost. Some apps then d
 
 ## What you can do
 
-The names differ between apps, so here is each idea with Claude Code as the example.
+These ideas work in most apps, but the command names differ.
 
-- **See what's using the space** (`/context`).
-- **Summarise**, and say what to keep (`/compact focus on the login bug`).
-- **Start fresh** when you switch tasks (`/clear`).
+- **See what's using the space** (in Claude Code: `/context`).
+- **Summarise**, and say what to keep (in Claude Code: `/compact focus on the login bug`).
+- **Start fresh** when you switch tasks (in Claude Code: `/clear`).
 - **Open a new session** to keep separate work apart.
 
 ## Good habits

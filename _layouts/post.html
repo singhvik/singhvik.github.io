@@ -5,7 +5,7 @@ layout: default
   <header>
     <span class="tag">{{ page.tags.first | default: page.categories.last }}</span>
     <h1>{{ page.title | escape }}</h1>
-    <p class="meta">{{ page.date | date: "%-d %B %Y" }}, {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read</p>
+    <p class="meta">{{ page.date | date: "%-d %B %Y" }}, {{ content | strip_html | number_of_words | divided_by: 200 | plus: 1 }} min read</p>
   </header>
   <div class="post-content">{{ content }}</div>
   {% assign more = page.next | default: page.previous %}

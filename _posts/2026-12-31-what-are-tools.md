@@ -5,7 +5,7 @@ date: 2026-12-31 00:00:00 +1300
 tags: [ai, tools, basics]
 ---
 
-An LLM predicts the next word. It can't check today's weather or read your files. **Tools** let it do that.
+In [the last post]({% post_url 2026-11-12-what-is-an-llm %}) we saw that an LLM predicts the next word. It can't check today's weather or read your files. **Tools** let it do that.
 
 ## How it works
 

@@ -5,7 +5,7 @@ date: 2026-12-31 00:00:00 +1300
 tags: [ai, tools, basics]
 ---
 
-In [the last post]({% post_url 2026-11-12-what-is-an-llm %}) we saw that an LLM predicts the next word. It can't check today's weather or read your files. **Tools** let it do that.
+An LLM predicts the next word. It can't check today's weather or read your files. **Tools** let it do that.
 
 ## How it works
 
@@ -62,7 +62,3 @@ Building your own tool, for your code or to plug into an AI client? The model ca
 - **One job per tool.**
 - **Return helpful errors.** "City not found, try adding the country" beats "Error 400".
 - **Ask a person first** before deleting, sending or paying.
-
-## What's next
-
-Let the model use tools again and again until a job is done, and you have an **agent**. That's the next post.
